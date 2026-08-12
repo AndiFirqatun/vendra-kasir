@@ -11,7 +11,9 @@ const pool = mysql.createPool({
   queueLimit: 0
 });
 
+
 // Promisify untuk async/await
+// pormisepool add
 const promisePool = pool.promise();
 
 // Test koneksi
