@@ -69,6 +69,7 @@ router.get('/', authMiddleware, async (req, res) => {
   }
 });
 
+
 // Get product by ID
 router.get('/:id', authMiddleware, async (req, res) => {
   try {
